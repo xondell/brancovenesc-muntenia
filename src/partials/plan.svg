@@ -1,0 +1,86 @@
+<svg class="plan-svg" viewBox="0 0 900 620" role="img" aria-labelledby="plan-title plan-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="plan-title">Схема плана старой церкви монастыря Синая</title>
+  <desc id="plan-desc">Притвор на западе, пранаос, наос с куполом, алтарь на востоке; три прямоугольные апсиды. Схема не является обмером.</desc>
+
+  <!-- room fills -->
+  <g>
+    <g class="plan-room is-active" data-plan-room="porch" tabindex="0" role="button" aria-label="Открытый притвор">
+      <rect x="92" y="232" width="146" height="164" rx="1"/>
+    </g>
+    <g class="plan-room" data-plan-room="narthex" tabindex="0" role="button" aria-label="Пранаос">
+      <rect x="238" y="232" width="130" height="164" rx="1"/>
+    </g>
+    <g class="plan-room" data-plan-room="nave" tabindex="0" role="button" aria-label="Наос">
+      <rect x="368" y="212" width="210" height="204" rx="1"/>
+    </g>
+    <g class="plan-room" data-plan-room="altar" tabindex="0" role="button" aria-label="Алтарь">
+      <rect x="578" y="232" width="132" height="164" rx="1"/>
+    </g>
+    <g class="plan-room" data-plan-room="apses" tabindex="0" role="button" aria-label="Боковые апсиды">
+      <rect x="400" y="100" width="146" height="112" rx="1"/>
+      <rect x="400" y="416" width="146" height="112" rx="1"/>
+    </g>
+  </g>
+
+  <!-- outer contour and walls -->
+  <path class="plan-outline" d="M92 232 H238 V232 H368 V212 H400 V100 H546 V212 H578 V232 H710 V396 H578 V416 H546 V528 H400 V416 H368 V396 H238 V396 H92 Z"/>
+  <path class="plan-wall" d="M238 232 V396 M368 212 V416 M400 212 H546 M400 416 H546 M578 232 V396 M92 396 H238 M92 232 H238"/>
+  <!-- inner shallow side apses -->
+  <path class="plan-apse" d="M400 212 V100 H546 V212" fill="none"/>
+  <path class="plan-apse" d="M400 416 V528 H546 V416" fill="none"/>
+  <!-- altar apse inner curve -->
+  <path class="plan-dome" d="M578 260 C642 268 668 288 668 314 C668 340 642 360 578 368" fill="none"/>
+  <!-- dome -->
+  <circle class="plan-dome" cx="473" cy="314" r="88"/>
+  <!-- inner columns -->
+  <circle class="plan-column" cx="408" cy="260" r="7"/>
+  <circle class="plan-column" cx="538" cy="260" r="7"/>
+  <circle class="plan-column" cx="408" cy="368" r="7"/>
+  <circle class="plan-column" cx="538" cy="368" r="7"/>
+  <!-- porch columns (8) -->
+  <circle class="plan-column" cx="102" cy="252" r="5.5"/>
+  <circle class="plan-column" cx="102" cy="292" r="5.5"/>
+  <circle class="plan-column" cx="102" cy="336" r="5.5"/>
+  <circle class="plan-column" cx="102" cy="376" r="5.5"/>
+  <circle class="plan-column" cx="148" cy="238" r="5.5"/>
+  <circle class="plan-column" cx="148" cy="390" r="5.5"/>
+  <circle class="plan-column" cx="194" cy="238" r="5.5"/>
+  <circle class="plan-column" cx="194" cy="390" r="5.5"/>
+  <!-- steps -->
+  <path class="plan-steps" d="M72 246 H92 M66 262 H92 M60 278 H92 M66 342 H92 M72 358 H92 M66 374 H92"/>
+
+  <!-- bell tower above porch -->
+  <rect x="124" y="274" width="80" height="80" fill="none" stroke="rgba(93,65,35,.5)" stroke-width="1" stroke-dasharray="4 4"/>
+  <text class="plan-sublabel" x="164" y="320" text-anchor="middle" font-size="9">колокольня</text>
+  <text class="plan-sublabel" x="164" y="333" text-anchor="middle" font-size="9">над притвором</text>
+
+  <!-- room labels -->
+  <text class="plan-label" x="165" y="220" text-anchor="middle">ПРИТВОР</text>
+  <text class="plan-sublabel" x="165" y="414" text-anchor="middle">открытый · 7 арок</text>
+  <text class="plan-label" x="303" y="220" text-anchor="middle">ПРОНАОС</text>
+  <text class="plan-sublabel" x="303" y="414" text-anchor="middle">нартекс</text>
+  <text class="plan-label" x="473" y="324" text-anchor="middle">НАОС</text>
+  <text class="plan-sublabel" x="473" y="340" text-anchor="middle">под куполом</text>
+  <text class="plan-label" x="643" y="220" text-anchor="middle">АЛТАРЬ</text>
+  <text class="plan-sublabel" x="643" y="414" text-anchor="middle">главная апсида</text>
+  <text class="plan-label" x="473" y="160" text-anchor="middle">АПСИДА</text>
+  <text class="plan-label" x="473" y="488" text-anchor="middle">АПСИДА</text>
+  <text class="plan-sublabel" x="473" y="505" text-anchor="middle">боковые — уплощённые</text>
+
+  <!-- dimension -->
+  <path class="plan-leader" d="M92 558 H710"/>
+  <path class="plan-leader" d="M92 550 V566 M710 550 V566"/>
+  <text class="plan-dim" x="401" y="580" text-anchor="middle">≈ 15 м (по монографии)</text>
+  <path class="plan-leader" d="M48 232 V396"/>
+  <path class="plan-leader" d="M40 232 H56 M40 396 H56"/>
+  <text class="plan-dim" x="36" y="315" text-anchor="middle" transform="rotate(-90 36 315)">≈ 6 м</text>
+
+  <!-- compass / labels -->
+  <g transform="translate(824 86)">
+    <circle class="compass" cx="0" cy="0" r="22"/>
+    <path class="compass" d="M0 -34 L-5 0 L0 -5 L5 0 Z" fill="rgba(72,47,23,.55)" stroke="none"/>
+    <text class="compass-text" x="0" y="-39" text-anchor="middle">С</text>
+    <text class="compass-text" x="26" y="4" text-anchor="start">В</text>
+  </g>
+  <text class="plan-dim" x="786" y="566" text-anchor="end">Схема · не обмер</text>
+</svg>
